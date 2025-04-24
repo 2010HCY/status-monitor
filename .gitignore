@@ -1,0 +1,5 @@
+node_modules/
+index/img/
+wrangler.personal.toml
+.dev.vars*
+/.wrangler

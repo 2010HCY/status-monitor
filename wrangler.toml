@@ -1,0 +1,20 @@
+name = "status-monitor"
+workers_dev = true
+compatibility_date = "2026-12-26"
+main = "src/worker.js"
+
+[[kv_namespaces]]
+binding = "STATUS"
+
+[triggers]
+crons = ["*/30 * * * *"]
+
+[observability.logs]
+enabled = false
+
+[assets]
+directory = "./index"
+binding = "ASSETS"
+
+[cache]
+enabled = true
